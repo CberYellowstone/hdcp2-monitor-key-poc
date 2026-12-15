@@ -2,7 +2,7 @@
 
 整理日期 2026-12-15。本文件列出从公开显示器固件中实际提取并通过密码学验证的 HDCP 2.x 接收端私钥，以及每组私钥在本次语料中观察到的全部适用型号与固件版本。
 
-私钥本体存放在同目录的 `keystore/hdcp2_receiver_keystore.json`，本文件只列识别信息、验证结论与适用范围。
+私钥本体存放在同目录的 `keys/hdcp2_receiver_keystore.json`，本文件只列识别信息、验证结论与适用范围。
 
 ## 已恢复的私钥
 
@@ -133,7 +133,7 @@
 
 ## 文件位置
 
-- 私钥库：`keystore/hdcp2_receiver_keystore.json`，含 n、p、q、d 与每组来源镜像的哈希。
-- 逐镜像命中记录：`scope_final_all.json`，`final_scope.json`。
-- 验证脚本：`rebuild_keystore.py` 构建，`final_verify.py` 跨厂商复验。
-- 扩展语料原文与解包产物：`D:\Temp\hdcp_corpus_20261215\`、`D:\Temp\hdcp_check_20261215\arch_lg\`、`extra_extract\`。
+- 私钥库：`keys/hdcp2_receiver_keystore.json`，含 n、p、q、d 与每组来源镜像的哈希。
+- 逐型号命中记录：`evidence/scope_final_all.json`。
+- 验证脚本：`poc/make_keys.py` 构建，`poc/selfcheck.py` 跨厂商复验。
+- 原始固件包未随仓库分发；522 字节公开证书见 `samples/`。

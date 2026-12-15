@@ -77,7 +77,7 @@ LC128 是链条上另一项必需材料，与私钥无关，是全局常量。�
 
 **形态二：带 HDMI 输入的采集卡。** 市面上的采集卡多数只做视频采样，不过 HDCP 握手，遇到受保护信号会黑屏或降级。若采集卡的固件允许替换 HDCP 处理逻辑，可以把它当作形态一的简化版。具体型号把 HDCP 接收端做在可编程器件里，这条路才走得通。
 
-**形态三：软件接收端 + 本机显示。** 如果目标只是在自己的机器上播放受保护内容，不需要外部设备：在播放链路上接入一个实现了上述流程的虚拟接收端，用自己的显示输出。这条路绕开了物理链路问题，因为接收端与解密都在同一进程内。本次验证的 `software_receiver.py` 就是这一形态的核心。
+**形态三：软件接收端 + 本机显示。** 如果目标只是在自己的机器上播放受保护内容，不需要外部设备：在播放链路上接入一个实现了上述流程的虚拟接收端，用自己的显示输出。这条路绕开了物理链路问题，因为接收端与解密都在同一进程内。本次验证的 `poc/receiver.py` 就是这一形态的核心。
 
 ## 六、证书为什么不能自签
 
@@ -107,9 +107,9 @@ HDCP 规定的反制手段是把 Receiver ID 放进 SRM 吊销列表。当前公
 
 ## 九、产物位置
 
-- 软件接收端与发射端实现：`software_receiver.py`，用真实 PEM 跑完整链路。
-- 握手仿真与自签证书对照：`simulate_handshake.py`，输出 `handshake_simulation.json`。
-- 私钥导出：`export_pem.py`，产出 `keystore/hdcp_rx_19b2e50ce7.pem` 与 `keystore/hdcp_rx_d235f5c09a.pem`。
-- 时间预算测算：`latency_budget.py`、`locality_budget.py`。
-- 硬件盘点：`hardware_inventory.py`、`hw_devices.py`。
-- 汇总数据：`utilisation_summary.json`。
+- 软件接收端与发射端实现：`poc/receiver.py` 与 `poc/transmitter.py`，入口为 `poc/run_poc.py`。
+- 握手仿真与自签证书对照：`poc/run_poc.py`，输出 `evidence/handshake_simulation.json`。
+- 私钥导出：`poc/make_keys.py`，产出 `keys/hdcp_rx_19b2e50ce7.pem` 与 `keys/hdcp_rx_d235f5c09a.pem`。
+- 时间预算测算：`poc/bench_latency.py`。
+- 硬件盘点与实测输出：`docs/04-validation-log.md`。
+- 汇总数据：`evidence/utilisation_summary.json`。

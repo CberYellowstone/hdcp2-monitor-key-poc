@@ -1,6 +1,6 @@
 # HDCP 2.x 固件私钥泄露：独立核对与复现报告
 
-核对日期 2026-12-15。核对对象是 `HDCP_monitor_purchase_check_2026-12-14.xlsx`、`HDCP_verification_results_2026-12-14.json`，以及蓝点网摘要指向的原始研究（Binary Ninja 博客，2026-12-10）。
+核对日期 2026-12-15。核对对象是 `HDCP_monitor_purchase_check_2026-12-14.xlsx`、待核对的原始 JSON 输入（外部文件），以及蓝点网摘要指向的原始研究（Binary Ninja 博客，2026-12-10）。
 
 ## 结论
 
@@ -20,7 +20,7 @@
 
 ## Gigabyte M27Q rev.1.0 F08
 
-从官方地址下载 `GIGABYTE_M27Q_F08.zip`，3,542,740 字节，SHA-256 为 `8563b126…5f3593`，与 JSON 一致。包内是 7z 自解压程序，用 7z 静态解开得到 `FWUPD/F08.bin`，1,048,576 字节，SHA-256 为 `8da41af4…b9bb3`，同样一致。更新器未执行。
+从官方地址下载 `GIGABYTE_M27Q_F08.zip`，3,542,740 字节，SHA-256 为 `8563b126…5f3593`，与 JSON 一致。包内是 7z 自解压程序，用 7z 静态解开得到 GIGABYTE M27Q F08 更新包内成员（未随仓库分发），1,048,576 字节，SHA-256 为 `8da41af4…b9bb3`，同样一致。更新器未执行。
 
 镜像偏移 29004 处是 522 字节接收端证书：Receiver ID 为 `19b2e50ce7`，证书 SHA-256 为 `1e974f0d2dcc6a9a7587a6ba69d03366d317863584fd5ef2f8edeae1b0630bf6`，1024 位模数，公钥指数 65537。证书前 138 字节用生产公钥验签通过。这一结果与研究表格第 3 组的 `19b2…` 与 `1e97…` 完全对上。
 
@@ -100,11 +100,11 @@ LG、Samsung 都没有公开声明。LG 的显示器安全公告栏自 2019 年 
 
 ## 摘要与研究正文的事实核对
 
-JSON 的 `srm_verification` 与 `firmware_sample_verification` 里共有 16 项可独立复算的数值，全部与本次实测一致，包括 SRM 的字节数、SHA-256、版本、代次、吊销条数、验签结果，两个官方包的哈希，两个固件成员的哈希与字节数，以及证书哈希前缀 `1e97` 与 Receiver ID 前缀 `19b2`。核对脚本见 `claim_audit.py`。
+JSON 的 `srm_verification` 与 `firmware_sample_verification` 里共有 16 项可独立复算的数值，全部与本次实测一致，包括 SRM 的字节数、SHA-256、版本、代次、吊销条数、验签结果，两个官方包的哈希，两个固件成员的哈希与字节数，以及证书哈希前缀 `1e97` 与 Receiver ID 前缀 `19b2`。核对脚本见 `docs/04-validation-log.md`。
 
 研究正文的分品牌型号表按 31 个品牌累加等于 303，与 "303 models across 31 brands" 一致。12 组身份的编号与证书前缀两两不重复，代表型号共 16 个，加上正文另述的 LG 27GR83Q-B 与 LG 27GN950，合计 18 个，与表格的 18 行一一对应。这两个 LG 型号确实只出现在正文，未进入身份表，表格在"证据"一列对它们的区分也与原文一致。
 
-表格对 ASUS PA32UCX 的哈希核对准确。官方 `ASUS_PA32UCX_MCM108_WW.zip` 的 SHA-256 与华硕支持页公布的 `0D586BD9…AA56E` 相同，`PA32UCX.bin` 为 1,929,908 字节。镜像中存在 `HDCPCompute_GetLC128`、`HDCPCompute_VerifyCert`、`MSTAR_SECURE_STORE_FILE_MAGIC_ID` 等 HDCP 相关符号，说明该型号确有 HDCP 2.x 实现；用 zlib、raw deflate、LZMA、bzip2 在各偏移尝试解压均未成功，明文证书未检出。JSON 把这型号标为"不确定"并注明"不能证明安全"，判断恰当。证书身份这一列需要更新，见前面关于身份映射的一节。
+表格对 ASUS PA32UCX 的哈希核对准确。官方 `ASUS_PA32UCX_MCM108_WW.zip` 的 SHA-256 与华硕支持页公布的 `0D586BD9…AA56E` 相同，ASUS PA32UCX 固件成员（未随仓库分发） 为 1,929,908 字节。镜像中存在 `HDCPCompute_GetLC128`、`HDCPCompute_VerifyCert`、`MSTAR_SECURE_STORE_FILE_MAGIC_ID` 等 HDCP 相关符号，说明该型号确有 HDCP 2.x 实现；用 zlib、raw deflate、LZMA、bzip2 在各偏移尝试解压均未成功，明文证书未检出。JSON 把这型号标为"不确定"并注明"不能证明安全"，判断恰当。证书身份这一列需要更新，见前面关于身份映射的一节。
 
 JSON 只记录布尔值、不输出密钥和偏移。实测暴露程度更高：完整私钥可导出，并能生成被证书公钥接受的签名。
 
@@ -112,7 +112,7 @@ JSON 只记录布尔值、不输出密钥和偏移。实测暴露程度更高：
 
 814 份镜像、303 型号、31 品牌的全量语料没有重建。本次跑了 52 个官方包、398 个成员的扩展扫描，覆盖 ASUS、Gigabyte、MSI、Samsung、I-O DATA、Pixio 六个品牌，另加 Pixio 两个包的主线深度验证。实机 HDMI 握手没有做，本机没有逻辑分析仪和样机，"Pixio PX278 Wave 与 Samsung U32J590 在真实握手中出示泄露身份"这一条只能依据原文。受保护视频解密没有做，ZCU104 之类的接收端不在本次范围内。
 
-LG 27GN950 V3.9.0 镜像取不到。`lmu.lge.com/ExternalService/onscreencontrol/fw/27GN950_DSC` 只返回 15 字节的 `NotAllowedPage`；2020 年的 `MODEL_27GN950_SV3.04…zip` 能下载，但内部文件是加密 zip，常见密码均失败，密码在更新程序内部。作者开源的 `firmware_view.py` 写死了 `IMAGE_SIZE = 3_185_036` 与 `IMAGE_SHA256 = 984be49c…f97d41`，标注为"已验证的 LG 27GN950 V3.9.0 更新器布局"，这佐证该镜像存在且被分析过，本机无法取得同一份字节。
+LG 27GN950 V3.9.0 镜像取不到。`lmu.lge.com/ExternalService/onscreencontrol/fw/27GN950_DSC` 只返回 15 字节的 `NotAllowedPage`；2020 年的 `MODEL_27GN950_SV3.04…zip` 能下载，但内部文件是加密 zip，常见密码均失败，密码在更新程序内部。作者开源的 作者开源的 Binary Ninja 插件脚本（外部链接） 写死了 `IMAGE_SIZE = 3_185_036` 与 `IMAGE_SHA256 = 984be49c…f97d41`，标注为"已验证的 LG 27GN950 V3.9.0 更新器布局"，这佐证该镜像存在且被分析过，本机无法取得同一份字节。
 
 Samsung U32J590 的官方下载只提供 2018 年的驱动安装包（`U32J59xUQ.exe`，8,507,392 字节），内部是 `Samsung_MonSetup_091006.exe` 加 inf/icm/cat，属于驱动而非固件镜像，无法用于证书扫描。LG 的 27UP850、34WQ75C、G5 同样只发布驱动与 OnScreen Control 工具，没有 scaler 固件。
 
@@ -122,12 +122,18 @@ Dough Spectrum One 的固件托管在需要登录的 SharePoint 租户，没有�
 
 ## 利用方法与适用范围
 
-私钥恢复之后的完整利用链路（AKE 交换 km、本地性检查、SKE、内容解密）单独写在 `HDCP利用方法报告.md`，配套实现为 `software_receiver.py`。该文档同时说明自签证书为何走不通、物理链路的时间预算、以及三种可行搭建形态。
+私钥恢复之后的完整利用链路（AKE 交换 km、本地性检查、SKE、内容解密）单独写在 `HDCP利用方法报告.md`，配套实现为 `poc/receiver.py`。该文档同时说明自签证书为何走不通、物理链路的时间预算、以及三种可行搭建形态。
 
-私钥本体与逐型号适用范围见 `HDCP私钥清单.md` 与 `keystore/hdcp2_receiver_keystore.json`：两组私钥分别覆盖 19 个与 34 个型号/固件组合，合计 53 个，涉及 13 个品牌。
+私钥本体与逐型号适用范围见 `HDCP私钥清单.md` 与 `keys/hdcp2_receiver_keystore.json`：两组私钥分别覆盖 19 个与 34 个型号/固件组合，合计 53 个，涉及 13 个品牌。
 
 ## 产物位置
 
-脚本与证据存放在 `D:\Temp\hdcp_check_20261215\`。主要入口：`verify_static.py`（SRM 解析、证书扫描、PKCS#1 验签）、`spec_selftest.py`（规范样本自测）、`chain_check.py`（Gigabyte 完整链条）、`pixio_verify.py`（Pixio 完整链条）、`provision_record.py`（LC128 布局）、`reproduce_all.py`（重算全部数字，输出 `final_evidence.json`）、`verify_all.py`（28 项断言）、`claim_audit.py`（JSON 数值逐项核对）。
+本仓库把核对过程中用到的工具整合成了一套可独立运行的脚本，位于 `poc/`。
 
-扩展语料与扫描结果存放在 `D:\Temp\hdcp_corpus_20261215\`：`rescan_corrected.json` 为修正扫描器后的逐包命中，`corpus_report.json` 为 52 个型号的下载记录与结论，`vendor_response_20261215.md` 为厂商与 DCP 公开动作的检索记录。下载的官方包、解包产物与哈希记录同在这两个目录中。
+`poc/hdcp.py` 提供证书解析、DCP 生产公钥验签与密钥导入；`poc/scan_firmware.py` 扫描任意固件镜像并按公钥指数加验签定位证书；`poc/receiver.py` 与 `poc/transmitter.py` 是协议两端；`poc/run_poc.py` 跑完整认证链路；`poc/selfcheck.py` 对仓库内全部断言做自检；`poc/make_keys.py` 从密钥库重建 PEM；`poc/bench_latency.py` 测算本地性检查的时间预算。
+
+机器可读的核对结果在 `evidence/`：`reproduction_result.json` 记录 SRM 与固件样本的核对结论，`final_evidence.json` 汇总各组身份的证书与因子位置，`scope_final_all.json` 是逐型号的命中记录，`handshake_simulation.json` 与 `utilisation_summary.json` 对应利用链路的验证。
+
+规范样本自测、JSON 数值逐项核对、跨厂商验签的完整输出记录在 `docs/04-validation-log.md`。
+
+原始固件包未随仓库分发。私钥对应的 522 字节公开证书存放在 `samples/`，使 PoC 无需重新下载固件即可运行。
