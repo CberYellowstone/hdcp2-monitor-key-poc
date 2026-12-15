@@ -1,0 +1,82 @@
+{
+  "identities": {
+    "19b2": {
+      "receiver_id_5": "19b2e50ce7",
+      "cert_sha256": "1e974f0d2dcc6a9a7587a6ba69d03366d317863584fd5ef2f8edeae1b0630bf6",
+      "protocol_descriptor": 1,
+      "modulus_bits": 1024,
+      "pem_exported": true,
+      "scope_models": 19,
+      "scope_brands": 4
+    },
+    "d235": {
+      "receiver_id_5": "d235f5c09a",
+      "cert_sha256": "2f7581d2beb00dcb90735e242fab124c241bfbbd42ff9bf6b329a7d58c99d131",
+      "protocol_descriptor": 0,
+      "modulus_bits": 1024,
+      "pem_exported": true,
+      "scope_models": 34,
+      "scope_brands": 12
+    }
+  },
+  "chain_verified": {
+    "19b2": {
+      "receiver_id": "19b2e50ce7",
+      "protocol_descriptor": 1,
+      "cert_verified_by_transmitter": true,
+      "oaep_km_roundtrip": true,
+      "kd_agreement": true,
+      "h_prime_accepted": true,
+      "locality_check_passed": true,
+      "session_key_recovered": true,
+      "content_key_agreement": true,
+      "payload_decrypted": true
+    },
+    "d235": {
+      "receiver_id": "d235f5c09a",
+      "protocol_descriptor": 0,
+      "cert_verified_by_transmitter": true,
+      "oaep_km_roundtrip": true,
+      "kd_agreement": true,
+      "h_prime_accepted": true,
+      "locality_check_passed": true,
+      "session_key_recovered": true,
+      "content_key_agreement": true,
+      "payload_decrypted": true
+    }
+  },
+  "lc128": "b5d8e9ab5f8afeca3855b1a51ec9bc0f",
+  "locality_budget_ms": 7.0,
+  "receiver_crypto_cost": {
+    "hmac_sha256_us_median": 2.3,
+    "rsa_oaep_decrypt_ms_median": 0.1,
+    "aes_ecb_mb_per_s": 1650
+  },
+  "transport_fit": {
+    "HDMI DDC 100 kHz": {
+      "wire_ms": 4.14,
+      "remaining_ms": 2.86,
+      "lan_ok": true,
+      "wan_ok": false
+    },
+    "HDMI DDC 400 kHz": {
+      "wire_ms": 1.035,
+      "remaining_ms": 5.965,
+      "lan_ok": true,
+      "wan_ok": false
+    },
+    "DisplayPort AUX": {
+      "wire_ms": 0.414,
+      "remaining_ms": 6.586,
+      "lan_ok": true,
+      "wan_ok": false
+    }
+  },
+  "hardware": {
+    "cpu": "13th Gen Intel Core i9-13900H",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop",
+    "hdmi_input_present": false,
+    "hdmi_capture_device_present": false,
+    "note": "no HDMI/DP input or capture hardware on this machine; physical-link demonstration not possible here"
+  }
+}

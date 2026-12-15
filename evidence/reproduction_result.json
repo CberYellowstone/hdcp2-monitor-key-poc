@@ -1,0 +1,113 @@
+{
+  "artifacts": {
+    "gigabyte_m27q_f08_zip_sha256": "8563b1266e71545beeaa2af0deb65ee2baacd26340dd77fcb185bd30f45f3593",
+    "gigabyte_m27q_f08_bin_sha256": "8da41af40facaf774e6a19e5da6c864f888a6ef82be19dade0217db493cb9bb3",
+    "gigabyte_m27q_fa08_bin_sha256": "589be8822792c971640ad8a21725710cc5df8f124fd556a5feeded8e792a809d",
+    "asus_pa32ucx_zip_sha256": "0d586bd9c923b635f25db7e0386107ee38968a65905840ecdc988e5c09faa56e",
+    "asus_pa32ucx_bin_sha256": "331b6f1d4ff8f9a238cffecb827ba648216baed5846260d26912a6fc6a170d16",
+    "pixio_px277_zip_sha256": "700cfc16c5e1ae1a13e1145787d75eb2226e9abe7a037c991426e03e707e1faa",
+    "pixio_px277_merge_sha256": "f7a1475daff06dbab89504f77d0866b91b9edaa07f5f5d46af0970e694543f73",
+    "pixio_k270wl2_zip_sha256": "6c7ab41a0255f1812ea9c6f1c412cd59ce92f76c7d65ffc1fa2a24c7211ca016",
+    "pixio_k270wl2_merge_sha256": "8e7b355dd717013c5011991b15a8645e6b091fff417c8c7fa0002aeda3f8bff6",
+    "samsung_u32j59xuq_setup_sha256": "53aeba4f94c71f97ecb230302abc80a9011b35be75a181bb7e672bfbc5a33dd2",
+    "hdcp2_srm_sha256": "fcb3ea427cf4c150ffc990bad9fb3fc349a5ca476702e29936d5c84d0d105512"
+  },
+  "srm": {
+    "bytes": 396,
+    "srm_id": 9,
+    "hdcp2_indicator": 1,
+    "reserved_8": 0,
+    "srm_version": 3,
+    "srm_generation": 1,
+    "length_field": 391,
+    "number_of_devices": 0,
+    "first_generation_length_recomputed": 391,
+    "first_generation_length_matches": true,
+    "trailing_bytes": 0,
+    "device_ids": [],
+    "signature_valid": true
+  },
+  "identities": {
+    "GIGABYTE M27Q rev1.0 F08": {
+      "receiver_id_5": "19b2e50ce7",
+      "cert_sha256": "1e974f0d2dcc6a9a7587a6ba69d03366d317863584fd5ef2f8edeae1b0630bf6",
+      "cert_sha256_prefix": "1e97",
+      "dcp_signature_valid": true,
+      "modulus_bits": 1024,
+      "public_exponent": 65537,
+      "factors_adjacent": [
+        29526,
+        29590
+      ],
+      "p_times_q_equals_n": true,
+      "derived_d_signs_verifiable_message": true
+    },
+    "Pixio PX277 Pro MERGE.bin": {
+      "receiver_id_5": "d235f5c09a",
+      "cert_sha256": "2f7581d2beb00dcb90735e242fab124c241bfbbd42ff9bf6b329a7d58c99d131",
+      "cert_sha256_prefix": "2f75",
+      "dcp_signature_valid": true,
+      "modulus_bits": 1024,
+      "public_exponent": 65537,
+      "factors_adjacent": [
+        1234305,
+        1234369
+      ],
+      "p_times_q_equals_n": true,
+      "derived_d_signs_verifiable_message": true
+    },
+    "Pixio K270WL2 MERGE.bin": {
+      "receiver_id_5": "d235f5c09a",
+      "cert_sha256": "2f7581d2beb00dcb90735e242fab124c241bfbbd42ff9bf6b329a7d58c99d131",
+      "cert_sha256_prefix": "2f75",
+      "dcp_signature_valid": true,
+      "modulus_bits": 1024,
+      "public_exponent": 65537,
+      "factors_adjacent": [
+        636840,
+        636904
+      ],
+      "p_times_q_equals_n": true,
+      "derived_d_signs_verifiable_message": true
+    }
+  },
+  "shared_16_byte_constant": {
+    "value_hex": "b5d8e9ab5f8afeca3855b1a51ec9bc0f",
+    "facsimile_lc128_from_spec_equal": false,
+    "presence": {
+      "GIGABYTE F08": {
+        "present": true,
+        "occurrences": 1
+      },
+      "GIGABYTE FA08": {
+        "present": true,
+        "occurrences": 3
+      },
+      "ASUS PA32UCX": {
+        "present": false,
+        "occurrences": 0
+      },
+      "Pixio PX277": {
+        "present": true,
+        "occurrences": 1
+      },
+      "Pixio K270WL2": {
+        "present": true,
+        "occurrences": 1
+      }
+    },
+    "adjacency": {
+      "Pixio PX277": "immediately precedes the 384-byte DCP public key",
+      "Pixio K270WL2": "immediately precedes the two 512-bit factors of the d235 identity",
+      "GIGABYTE F08": "sits 20 bytes before the 19b2 certificate, and the same blob repeats before the DCP key region"
+    }
+  },
+  "not_confirmed_locally": [
+    "The 814-image / 303-model / 31-brand corpus was not rebuilt.",
+    "No HDMI handshake or media decryption was performed; no hardware available.",
+    "LIVE handshake attribution for Pixio PX278 Wave and Samsung U32J590 rests on the article.",
+    "LG 27GN950 V3.9.0 image could not be fetched: lmu.lge.com returns NotAllowedPage and the older package is AES-encrypted with a vendor password.",
+    "ASUS PA32UCX payload is compressed/encoded; no plaintext certificate was located.",
+    "Revocation outcome for affected monitors is unobservable from public SRM v3 (0 entries)."
+  ]
+}

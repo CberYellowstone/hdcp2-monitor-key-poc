@@ -1,0 +1,61 @@
+{
+  "srm": {
+    "bytes": 396,
+    "sha256": "fcb3ea427cf4c150ffc990bad9fb3fc349a5ca476702e29936d5c84d0d105512",
+    "version": 3,
+    "generation": 1,
+    "revoked": 0,
+    "length_consistent": true,
+    "signature_valid": true
+  },
+  "gigabyte_m27q_f08": {
+    "receiver_id": "19b2e50ce7",
+    "cert_sha256": "1e974f0d2dcc6a9a7587a6ba69d03366d317863584fd5ef2f8edeae1b0630bf6",
+    "cert_valid": true,
+    "modulus_bits": 1024,
+    "exponent": 65537,
+    "factor_offsets": [
+      29526,
+      29590
+    ],
+    "factor_pair_product_matches": true,
+    "lc128_candidate_present": true
+  },
+  "pixio_px277": {
+    "receiver_id": "d235f5c09a",
+    "cert_sha256": "2f7581d2beb00dcb90735e242fab124c241bfbbd42ff9bf6b329a7d58c99d131",
+    "cert_valid": true,
+    "modulus_bits": 1024,
+    "exponent": 65537,
+    "factor_offsets": [
+      1234305,
+      1234369
+    ],
+    "factor_pair_product_matches": true,
+    "lc128_candidate_present": true
+  },
+  "pixio_k270_shipped_as_px278": {
+    "receiver_id": "d235f5c09a",
+    "cert_sha256": "2f7581d2beb00dcb90735e242fab124c241bfbbd42ff9bf6b329a7d58c99d131",
+    "cert_valid": true,
+    "modulus_bits": 1024,
+    "exponent": 65537,
+    "factor_offsets": [
+      636840,
+      636904
+    ],
+    "factor_pair_product_matches": true,
+    "lc128_candidate_present": true
+  },
+  "corpus": {
+    "packages": 52,
+    "members": 398,
+    "valid_cert_records": 44,
+    "distinct_receiver_ids": [
+      "19b2e50ce7",
+      "d235f5c09a"
+    ],
+    "distinct_cert_bodies": 2,
+    "packages_with_valid_cert": 33
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "19b2": {
+    "receiver_id": "19b2e50ce7",
+    "protocol_descriptor": 1,
+    "cert_verified_by_transmitter": true,
+    "oaep_km_roundtrip": true,
+    "kd_agreement": true,
+    "h_prime_accepted": true,
+    "locality_check_passed": true,
+    "session_key_recovered": true,
+    "content_key_agreement": true,
+    "payload_decrypted": true
+  },
+  "d235": {
+    "receiver_id": "d235f5c09a",
+    "protocol_descriptor": 0,
+    "cert_verified_by_transmitter": true,
+    "oaep_km_roundtrip": true,
+    "kd_agreement": true,
+    "h_prime_accepted": true,
+    "locality_check_passed": true,
+    "session_key_recovered": true,
+    "content_key_agreement": true,
+    "payload_decrypted": true
+  }
+}
