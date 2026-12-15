@@ -68,3 +68,55 @@ variant entirely.
   HDCP logic). The author of the original research used a ZCU104.
 - Decryption of any real protected content: the PoC decrypts its own test vectors, which is
   sufficient to prove the keys and the protocol chain.
+
+## Second corpus campaign (independent re-scan)
+
+A second collection round targeted vendors the first pass could not reach. Every finding below
+was re-scanned from disk with this repository's own scanner rather than taken from the
+collection notes.
+
+Newly confirmed carriers of `d235f5c09a / 2f75`, all with the private factors in the same image:
+
+| Brand | Model | Firmware |
+| --- | --- | --- |
+| Sony | INZONE M9 II (SDM-27U9M2) | M006, M007 |
+| CORSAIR | XENEON 315QHD165 | V102 |
+| Dough | Spectrum One (ES07D03) | v105 rev957, v106 rev988, v108 rev1148, v1169-E771 Beta03 |
+| Elo | 1302L | Resume-on-Touch monitor FW |
+| Cooler Master | GP27U, GP2711 | v1.45 (Firmware B), v1.05 |
+| InterPixel | IPQ27X70 | REV1 |
+| BenQ | SW272U | V007 |
+| HP | Z27q G3, Z32, Z24u G3, Z27xs G3, P34hc G4 | 1.3.5.0, 1.44.43, 1.2.11.0, 1.1.18.0, 1.0.4.0 |
+
+One new carrier of `19b2e50ce7 / 1e97`, certificate only, no factors in the image:
+
+| Brand | Model | Firmware |
+| --- | --- | --- |
+| BenQ | MOBIUZ EX3210U | V012 |
+
+Packages scanned with no certificate present: HP Z32k G3, E27u G4, P32u G5; ZOWIE XL2566K;
+Alienware AW3423DWF; Lenovo Y27q-20, Qreator 27; BenQ EW3270U, EL2870U, PD2725U, PD3220U,
+SW271C, EX3410R, EX3415R, EW3880R.
+
+Packages that could not be obtained: ViewSonic (support site rebuilt as a search form, no
+firmware section), iiyama (Cloudflare challenge on every path), Acer (HTTP/2 protocol error and
+403; the global driver library has no firmware category for these models), Dell/Alienware
+(driver detail pages 403, `dl.dell.com` requires an unpublished folder id), ZOWIE XL2546K
+(only drivers and EDID packages published), Dough ES07DC9 / ES07D02 / ES07E30 (the support page
+generates no links; guessed CDN paths return Shopify placeholder pages).
+
+The reference research assigns `0ec1…/b82c…` to Sony INZONE M9 II, `1636…/6dfd…` to CORSAIR
+XENEON 315QHD165 and `f65d…/f7b5…` to Dough Spectrum One. None of those three identities appear
+in any official public firmware obtained for those models; all carry `d235 / 2f75` instead.
+AES brute force over the surrounding constants, plus deflate / zlib / LZMA / bzip2 sweeps at every
+offset, produced no further certificates, so the discrepancy is recorded rather than resolved.
+
+### Commands used in this campaign
+
+```
+python poc/scan_firmware.py --from-factors <package or member>   # per-package re-verification
+python poc/selfcheck.py                                          # after merging the new rows
+```
+
+`selfcheck.py` result after the merge: 27 checks, 0 failures.
+

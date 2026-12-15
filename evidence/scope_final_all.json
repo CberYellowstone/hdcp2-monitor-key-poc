@@ -1,246 +1,274 @@
 [
   {
-    "brand": "LG",
-    "model": "LG 27GN950",
-    "version": "V3.9.0 (2021-06-04)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "984be49ca20b4d6d1a6108f687160e63e73852df8e7d8c36b8158ce2f0f97d41",
-    "cert_offset": 1787857
-  },
-  {
-    "brand": "LG",
-    "model": "LG 27GP850",
-    "version": "V3.6.0 (2021-06-30)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "fa7556b606984973e71396b8efc76c7b0376402b63335ab8e46b435467e45938",
-    "cert_offset": 1824921
-  },
-  {
-    "brand": "LG",
-    "model": "LG 27GP950",
-    "version": "V4.4.0 (2022-03-07)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "762a42af86a8957602fe205571a007ab00da5dbbb295d65569bdd0a87dcc0943",
-    "cert_offset": 1853561
-  },
-  {
-    "brand": "LG",
-    "model": "LG 27GP950",
-    "version": "V4.6.0 (2022-09-21)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "668e7c765f65452165afdc67697757d972a6b9154983680b0ba7013783e8fd84",
-    "cert_offset": 1853561
-  },
-  {
-    "brand": "LG",
-    "model": "LG 28MQ780",
-    "version": "V3.3.0 (2022-12-19)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "966b3b38e7a1d14f0e2df06d78922fa5a7c5aff67d1ed7fbbd1245b12d60a645",
-    "cert_offset": 1853561
-  },
-  {
-    "brand": "LG",
-    "model": "LG 34WK95U",
-    "version": "V4.12.0 (2020-10-26)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "c0ac7c4c0aa9c767b771dd3b1c1010e4365f2802ddfd1a0e698604216f286db9",
-    "cert_offset": 1788217
-  },
-  {
-    "brand": "LG",
-    "model": "LG 27GP950 (DSC box)",
-    "version": "V4.4.0 / V4.6.0",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true,
-    "image_sha256": "6fbe357a3a705d0e736704aee6c0df52ca60aea676ea34a363fc8df99c5e7e45",
-    "cert_offset": 650261
-  },
-  {
-    "brand": "GIGABYTE",
-    "model": "GIGABYTE M27Q rev 1.0",
-    "version": "F08",
-    "receiver_id": "19b2e50ce7",
-    "key_in_image": true
-  },
-  {
-    "brand": "Pixio",
-    "model": "Pixio PX277 Pro",
-    "version": "FW V1.1",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "Pixio",
-    "model": "Pixio PX278 (non-Wave)",
-    "version": "V1.5",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
     "brand": "ASUS",
-    "model": "ASUS PA24AC",
+    "model": "PA24AC",
     "version": "MCM102",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PA27AC",
+    "model": "PA27AC",
     "version": "MCM106",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PA27UCX",
+    "model": "PA27UCX",
     "version": "MCM104",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PA329CV",
+    "model": "PA329CV",
     "version": "MCM105",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PA329CV",
+    "model": "PA329CV",
     "version": "V032",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PA34VC",
+    "model": "PA34VC",
     "version": "MCM102",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PG27AQDM",
+    "model": "PG27AQDM",
     "version": "MCM112",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PG32UQ",
+    "model": "PG32UQ",
     "version": "V034",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PG42UQ",
+    "model": "PG42UQ",
     "version": "V040",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
     "brand": "ASUS",
-    "model": "ASUS PG48UQ",
+    "model": "PG48UQ",
     "version": "V031",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
     "brand": "ASUS",
-    "model": "ASUS VG28UQL1A",
+    "model": "VG28UQL1A",
     "version": "V039",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
+    "brand": "BenQ",
+    "model": "MOBIUZ EX3210U",
+    "version": "V012",
+    "receiver_id": "19b2e50ce7",
+    "key_in_image": false
+  },
+  {
+    "brand": "BenQ",
+    "model": "SW272U",
+    "version": "V007",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Cooler Master",
+    "model": "GP2711",
+    "version": "v1.05",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Cooler Master",
+    "model": "GP27U",
+    "version": "v1.45 (Firmware B)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "CORSAIR",
+    "model": "XENEON 315QHD165",
+    "version": "V102",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Dough",
+    "model": "Spectrum One (ES07D03)",
+    "version": "V108 rev1148",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Dough",
+    "model": "Spectrum One (ES07D03)",
+    "version": "v105 rev957",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Dough",
+    "model": "Spectrum One (ES07D03)",
+    "version": "v106 rev988",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Dough",
+    "model": "Spectrum One (ES07D03)",
+    "version": "v108 rev1148",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Dough",
+    "model": "Spectrum One (ES07D03)",
+    "version": "v1169-E771 Beta03",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Elo",
+    "model": "1302L",
+    "version": "Resume-on-Touch monitor FW",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Elo",
+    "model": "1302L",
+    "version": "monitor FW",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE G24F 2",
+    "model": "G24F",
     "version": "F01",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE G24F 2",
-    "version": "F03",
-    "receiver_id": "19b2e50ce7",
-    "key_in_image": true
-  },
-  {
-    "brand": "GIGABYTE",
-    "model": "GIGABYTE G24F 2",
-    "version": "F03",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "GIGABYTE",
-    "model": "GIGABYTE G24F 2",
-    "version": "F04",
-    "receiver_id": "19b2e50ce7",
-    "key_in_image": true
-  },
-  {
-    "brand": "GIGABYTE",
-    "model": "GIGABYTE G24F 2",
-    "version": "F04",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "GIGABYTE",
-    "model": "GIGABYTE G24F",
+    "model": "G24F 2",
     "version": "F01",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE G27Q",
+    "model": "G24F 2",
+    "version": "F03",
+    "receiver_id": "19b2e50ce7",
+    "key_in_image": true
+  },
+  {
+    "brand": "GIGABYTE",
+    "model": "G24F 2",
+    "version": "F03",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "GIGABYTE",
+    "model": "G24F 2",
+    "version": "F04",
+    "receiver_id": "19b2e50ce7",
+    "key_in_image": true
+  },
+  {
+    "brand": "GIGABYTE",
+    "model": "G24F 2",
+    "version": "F04",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "GIGABYTE",
+    "model": "G27Q",
     "version": "F06",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE G27QC",
+    "model": "G27QC",
     "version": "F02",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE G32QC",
+    "model": "G32QC",
     "version": "F11",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE M27Q-P",
+    "model": "M27Q rev 1.0",
+    "version": "F08",
+    "receiver_id": "19b2e50ce7",
+    "key_in_image": true
+  },
+  {
+    "brand": "GIGABYTE",
+    "model": "M27Q-P",
     "version": "F03",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE M27Q-P",
+    "model": "M27Q-P",
     "version": "F04",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "GIGABYTE",
-    "model": "GIGABYTE MO34WQC",
+    "model": "MO34WQC",
     "version": "F04",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "HP",
+    "model": "Z27q G3",
+    "version": "1.3.5.0 (2022-06-23)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "HP",
+    "model": "Z27xs G3",
+    "version": "1.1.18.0 (2023-05-24)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "InterPixel",
+    "model": "IPQ27X70",
+    "version": "REV1",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
@@ -267,63 +295,126 @@
   },
   {
     "brand": "IODATA",
-    "model": "I-O DATA LCD-GCWQ341XDB",
-    "version": "1.0.5",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "IODATA",
     "model": "I-O DATA LCD-GCU321HXAB",
     "version": "1.0.32",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
+    "brand": "IODATA",
+    "model": "I-O DATA LCD-GCWQ341XDB",
+    "version": "1.0.5",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "27GN950",
+    "version": "V3.9.0 (2021-06-04)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "27GP850",
+    "version": "V3.6.0 (2021-06-30)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "27GP950",
+    "version": "V4.4.0 (2022-03-07)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "27GP950",
+    "version": "V4.6.0 (2022-09-21)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "27GP950 (DSC box)",
+    "version": "V4.4.0 / V4.6.0",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "28MQ780",
+    "version": "V3.3.0 (2022-12-19)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "LG",
+    "model": "34WK95U",
+    "version": "V4.12.0 (2020-10-26)",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
     "brand": "MSI",
-    "model": "MSI Optix MAG274QRF",
+    "model": "MAG274QRF",
     "version": "V015",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
   },
   {
-    "brand": "SAMSUNG",
-    "model": "Samsung S27R750 (Space Monitor)",
-    "version": "1007.1",
-    "receiver_id": "19b2e50ce7",
+    "brand": "Pixio",
+    "model": "PX277 Pro",
+    "version": "FW V1.1",
+    "receiver_id": "d235f5c09a",
+    "key_in_image": true
+  },
+  {
+    "brand": "Pixio",
+    "model": "PX278 (non-Wave)",
+    "version": "V1.5",
+    "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "SAMSUNG",
-    "model": "Samsung S32A700NWU",
-    "version": "1014.0",
-    "receiver_id": "19b2e50ce7",
-    "key_in_image": true
-  },
-  {
-    "brand": "SAMSUNG",
-    "model": "Samsung Odyssey G7 S32BG750",
+    "model": "Odyssey G7 S32BG750",
     "version": "1014.1",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
     "brand": "SAMSUNG",
-    "model": "Samsung Odyssey G9 S49AG950",
+    "model": "Odyssey G9 S49AG950",
     "version": "1015.0",
     "receiver_id": "19b2e50ce7",
     "key_in_image": false
   },
   {
     "brand": "SAMSUNG",
-    "model": "Samsung S60D",
+    "model": "S27R750 (Space Monitor)",
+    "version": "1007.1",
+    "receiver_id": "19b2e50ce7",
+    "key_in_image": true
+  },
+  {
+    "brand": "SAMSUNG",
+    "model": "S32A700NWU",
+    "version": "1014.0",
+    "receiver_id": "19b2e50ce7",
+    "key_in_image": true
+  },
+  {
+    "brand": "SAMSUNG",
+    "model": "S60D",
     "version": "1007.3 / 1001.1",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   },
   {
     "brand": "SAMSUNG",
-    "model": "Samsung U28R550",
+    "model": "U28R550",
     "version": "1007.1",
     "receiver_id": "19b2e50ce7",
     "key_in_image": true
@@ -339,48 +430,6 @@
     "brand": "Sony",
     "model": "INZONE M9 II (SDM-27U9M2)",
     "version": "M007",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "Elo",
-    "model": "1302L",
-    "version": "monitor FW",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "Cooler Master",
-    "model": "GP27U",
-    "version": "v1.45 (FirmwareB)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "CORSAIR",
-    "model": "XENEON 315QHD165",
-    "version": "V102",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "Dough",
-    "model": "Spectrum One (ES07D03)",
-    "version": "V108 rev1148",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "HP",
-    "model": "Z27q G3",
-    "version": "1.3.5.0 (2022-06-23)",
-    "receiver_id": "d235f5c09a",
-    "key_in_image": true
-  },
-  {
-    "brand": "HP",
-    "model": "Z27xs G3",
-    "version": "1.1.18.0 (2023-05-24)",
     "receiver_id": "d235f5c09a",
     "key_in_image": true
   }
